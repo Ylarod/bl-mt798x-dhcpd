@@ -6,9 +6,9 @@
 / {
 	config {
 		bootcmd = "mtkboardboot";
-		blink_led = "oem:green:blue";
-		system_led = "oem:green:red";
-		reset_led = "oem:green:blue";
+		blink_led = "white:status";
+		system_led = "red:status";
+		reset_led = "white:status";
 	};
 
 	bl2_verify {

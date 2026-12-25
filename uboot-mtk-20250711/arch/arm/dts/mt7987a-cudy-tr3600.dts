@@ -36,25 +36,18 @@
 			gpios = <&pio 1 GPIO_ACTIVE_LOW>;
 			debounce-interval = <10>;
 		};
-
-		wps {
-			label = "wps";
-			linux,code = <KEY_WPS_BUTTON>;
-			gpios = <&pio 0 GPIO_ACTIVE_LOW>;
-			debounce-interval = <10>;
-		};
 	};
 
 	leds {
 		compatible = "gpio-leds";
 
-		led-blue {
-			label = "oem:green:blue";
+		led-white {
+			label = "white:status";
 			gpios = <&pio 48 GPIO_ACTIVE_LOW>;
 		};
 
 		led-red {
-			label = "oem:green:red";
+			label = "red:status";
 			gpios = <&pio 46 GPIO_ACTIVE_LOW>;
 		};
 	};
